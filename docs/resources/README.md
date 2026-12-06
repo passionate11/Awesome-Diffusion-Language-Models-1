@@ -8,9 +8,12 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 
 | Paper | Venue | Code | Weights |
 | :--- | :--- | :--- | :--- |
+| [TIDEmark](https://arxiv.org/abs/2611.39168) | arXiv 2026 | [Code](https://github.com/omerlux/TIDEmark) | — |
+| [Total Correlation](https://arxiv.org/abs/2611.31990) | [NeurIPS 2026 DiffuLM Workshop](https://7amin.github.io/diffulm-neurips2026/papers.html) | [Code](https://github.com/DovudAsadov/dllm-total-correlation) | — |
 | [Clover-35B-A3B-Preview](https://arxiv.org/abs/2611.24636) | arXiv 2026 | [Code](https://github.com/DiffuSpace/Clover-35B-A3B-Preview) | [Weights](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) |
 | [ReMaRL](https://arxiv.org/abs/2611.22576) | arXiv 2026 | [Code](https://github.com/EgorShibaev/remarl) | — |
 | [DiVR](https://arxiv.org/abs/2611.17320) | arXiv 2026 | [Code](https://github.com/minhaeoh/DiVR) | — |
+| [OnTrack](https://arxiv.org/abs/2610.31576) | arXiv 2026 | [Code](https://github.com/jinya1013/ontrack) | [Weights](https://huggingface.co/jinyas/ontrack) |
 | [CoDR](https://arxiv.org/abs/2610.08833) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1230/) | [Code](https://github.com/YueWu0301/CoDR) | — |
 | [Flash-dLLM](https://arxiv.org/abs/2609.26796) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152191) | [Code](https://github.com/VILA-Lab/Flash-dLLM) | — |
 | [Zarya](https://arxiv.org/abs/2609.19868) | arXiv 2026 | [Code](https://github.com/ai-forever/zarya) | [Weights](https://huggingface.co/ai-forever/Zarya-1.7B) |
@@ -139,6 +142,7 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 | [JPEG-DLM](https://arxiv.org/abs/2609.33698) | arXiv 2026 | [Code](https://github.com/infiniteYuanyl/JPEG-DLM) | [Weights](https://huggingface.co/Seele-Yuan/JPEG-DLM) |
 | [PlaidQ](https://arxiv.org/abs/2609.04531) | arXiv 2026 | — | [Weights](https://huggingface.co/fredzzp/plaidq-0.7b-1step) |
 | [AURORA-LM](https://arxiv.org/abs/2608.02602) | arXiv 2026 | [Code](https://github.com/fyv587/AURORA-LM) | [Weights](https://huggingface.co/fyv587/aurora-gpt2-owt) |
+| [DSL-LLaDA](https://arxiv.org/abs/2606.01024) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2101/) | [Code](https://github.com/fengsxy/DSL-LLaDA) | [Weights](https://huggingface.co/liddlefish/DSL-LLaDA-Beta1) |
 | [LDLM](https://arxiv.org/abs/2605.07933) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155226) | [Code](https://github.com/MeshchaninovViacheslav/ldlm) | [Weights](https://drive.google.com/drive/folders/1_TzSeJ5PZGdiNNCoNgakIdinHWR_Q6I2) |
 | [CoBit](https://arxiv.org/abs/2605.07013) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151917) | [Code](https://github.com/GBATZOLIS/BitstreamDiffusion) | [Weights](https://huggingface.co/gbatzolis/CoBit) |
 | [Cola DLM](https://arxiv.org/abs/2605.06548) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/154716) | [Code](https://github.com/ByteDance-Seed/Cola-DLM) | [Weights](https://huggingface.co/ByteDance-Seed/Cola-DLM) |
@@ -171,6 +175,7 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 
 | Paper | Venue | Code | Weights |
 | :--- | :--- | :--- | :--- |
+| [SwaFlow](https://arxiv.org/abs/2611.38244) | arXiv 2026 | [Code](https://github.com/swallow-llm/swaflow-suite) | [Weights](https://huggingface.co/tokyotech-llm/SwaFlow-3B-EMA) |
 | [Lafa](https://arxiv.org/abs/2610.28559) | arXiv 2026 | [Code](https://github.com/lafa-gh/large-flow-lms) | [Weights](https://huggingface.co/lafa-hf/lafa-0.5B) |
 | [BCT](https://arxiv.org/abs/2610.27641) | arXiv 2026 | [Code](https://github.com/daioba/bct) | [Weights](https://huggingface.co/daisuk30ba/BCT) |
 | [ELF-REG](https://arxiv.org/abs/2609.29102) | arXiv 2026 | [Code](https://github.com/lizeyu090312/scaling_dLM) | [Weights](https://huggingface.co/zl310/elf-reg) |
@@ -189,4 +194,5 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 
 | Paper | Venue | Code | Weights |
 | :--- | :--- | :--- | :--- |
+| [dLLMs as Judges](https://arxiv.org/abs/2611.36705) | EACL 2027 (accepted) | [Code](https://github.com/epfl-mints/dllms-as-judges) | — |
 | [Diffusion of Thoughts](https://arxiv.org/abs/2402.07754) | NeurIPS 2024 | [Code](https://github.com/hkunlp/diffusion-of-thoughts) | — |

@@ -11,14 +11,14 @@ A reading guide to language models that generate text by denoising. Follow eithe
 
 ## Browse by noisy state
 
-**250 papers & reports** · 166 with author code · 74 with released weights · Updated 2026-11-30
+**274 papers & reports** · 172 with author code · 77 with released weights · Updated 2026-12-07
 
 | Research track | Papers | What is being modeled? |
 | :--- | :--- | :--- |
-| [Discrete diffusion](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/discrete) | 177 | The noisy state is a token ID, a mask or another categorical value. |
-| [Continuous diffusion](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/continuous) | 51 | The noisy state is a real-valued vector, such as a token embedding, simplex logit or encoded latent. |
-| [Continuous flow models](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/flow) | 19 | A learned velocity transports continuous states toward text representations. |
-| [Cross-family comparisons and reports](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/cross) | 3 | Benchmarks, comparisons and technical reports spanning families or leaving the state unspecified. |
+| [Discrete diffusion](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/discrete) | 196 | The noisy state is a token ID, a mask or another categorical value. |
+| [Continuous diffusion](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/continuous) | 53 | The noisy state is a real-valued vector, such as a token embedding, simplex logit or encoded latent. |
+| [Continuous flow models](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/flow) | 21 | A learned velocity transports continuous states toward text representations. |
+| [Cross-family comparisons and reports](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/cross) | 4 | Benchmarks, comparisons and technical reports spanning families or leaving the state unspecified. |
 
 [By research question](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/topics) · [Author code and checkpoints](https://github.com/shawnluxc/Awesome-Diffusion-Language-Models/tree/main/docs/resources)
 

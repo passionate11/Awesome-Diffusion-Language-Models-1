@@ -4,7 +4,7 @@
 
 在词嵌入、单纯形上的连续表示或编码器潜空间中对实数向量去噪。
 
-[基础理论与目标函数 (13)](#topic-foundations) · [模型家族与预训练 (16)](#topic-models) · [对齐、蒸馏与推理训练 (6)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (4)](#topic-evaluation) · [应用 (6)](#topic-applications)
+[基础理论与目标函数 (14)](#topic-foundations) · [模型家族与预训练 (17)](#topic-models) · [对齐、蒸馏与推理训练 (6)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (4)](#topic-evaluation) · [应用 (6)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -14,6 +14,7 @@
 | :--- | :--- | :--- |
 | [Spherical Brownian Diffusion for Language Modeling](https://arxiv.org/abs/2610.35101) | arXiv 2026 | — |
 | [CoBit: Language Modeling with Bitstream Diffusion](https://arxiv.org/abs/2605.07013) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151917) | [代码](https://github.com/GBATZOLIS/BitstreamDiffusion) · [权重](https://huggingface.co/gbatzolis/CoBit) |
+| [Unlocking Continuous Diffusion Language Models via Discrete Stochastic Localization](https://arxiv.org/abs/2602.16169) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/153666) | — |
 | [CANDI: Hybrid Discrete-Continuous Diffusion Models](https://arxiv.org/abs/2510.22510) | [ICML 2026](https://proceedings.mlr.press/v306/pynadath26a.html) | — |
 | [Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](https://arxiv.org/abs/2510.03206) | [ICML 2026](https://proceedings.mlr.press/v306/zhou26bd.html) | [代码](https://github.com/zhouc20/CCDD) |
 | [Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling](https://arxiv.org/abs/2510.01329) | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b77b5e422b4e070e2811b73ea9bcf7-Abstract-Conference.html) | [代码](https://github.com/apple-aiml-research/ml-cadd) · [权重](https://huggingface.co/apple/CADD-Base-7B) |
@@ -31,6 +32,7 @@
 
 - **SBD** — 用球面布朗运动定义前向噪声，并比较同一几何空间中的多种反向采样器。
 - **CoBit** — 用定长二进制位表示词元，对连续带噪的位值去噪，并学习依赖上下文的修正项。
+- **DSL** — 用单位球面的词元嵌入和连续随机局部化通道建模；同一去噪器只读取带噪状态，可用于连续或离散与连续混合的采样日程。
 - **CANDI** — 混合模型把离散类别身份的破坏与连续类别排序的退化分开建模。
 - **CCDD** — 将离散序列更新与持续演化的连续潜状态耦合，让中间推理信息跨步保留。
 - **CADD** — 为被遮蔽的离散词元保留带噪连续提示，使信息可以跨去噪步传递。
@@ -57,6 +59,7 @@
 | [Denoising Hierarchical Representations: Joint Continuous Diffusion for Language Modeling](https://arxiv.org/abs/2610.08738) | arXiv 2026 | [代码](https://github.com/matol-16/HCDLM) · [权重](https://huggingface.co/matol-16/hcdlm) |
 | [Large Language Continuous Diffusion Models](https://arxiv.org/abs/2610.02665) | arXiv 2026 | [代码](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B/blob/main/modeling_nemotron_labs_sigma.py) · [权重](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B) |
 | [AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling](https://arxiv.org/abs/2608.02602) | arXiv 2026 | [代码](https://github.com/fyv587/AURORA-LM) · [权重](https://huggingface.co/fyv587/aurora-gpt2-owt) |
+| [DSL-LLaDA: Scaling Continuous Denoising to 8B Masked Diffusion LMs](https://arxiv.org/abs/2606.01024) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2101/) | [代码](https://github.com/fengsxy/DSL-LLaDA) · [权重](https://huggingface.co/liddlefish/DSL-LLaDA-Beta1) |
 | [BitLM: Unlocking Multi-Token Language Generation with Bitwise Continuous Diffusion](https://arxiv.org/abs/2605.11577) | arXiv 2026 | — |
 | [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/154716) | [代码](https://github.com/ByteDance-Seed/Cola-DLM) · [权重](https://huggingface.co/ByteDance-Seed/Cola-DLM) |
 | [CoDAR: Continuous Diffusion Language Models are More Powerful Than You Think](https://arxiv.org/abs/2603.02547) | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1007/) | — |
@@ -77,6 +80,7 @@
 - **H-CoBit** — 联合去噪词元身份和预训练词嵌入的粗粒度簇，让不同语义粒度协同生成。
 - **Nemotron-Labs-Sigma** — 从自回归权重初始化分块高斯扩散模型，研究连续去噪在推理和代码生成中的表现。
 - **AURORA-LM** — 分别学习可高保真解码的文本表示，以及负责生成这些表示的扩散先验。
+- **DSL-LLaDA** — 用高斯噪声和软嵌入混合将 8B 掩码模型改为连续去噪，各位置的实值向量共同演化，最后才选离散词元。
 - **BitLM** — 每块内用按位扩散头同时还原多个词元的编码，块间保留因果注意力。
 - **Cola DLM** — 将多个词元压缩为潜向量，在压缩空间生成，再由因果解码器还原离散文本。
 - **CoDAR** — 分析连续状态舍入为词元时的误差，并让带上下文的自回归解码器负责读出。

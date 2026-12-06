@@ -4,7 +4,7 @@
 
 The noisy state is a real-valued vector, such as a token embedding, simplex logit or encoded latent.
 
-[Foundations and objectives (13)](#topic-foundations) · [Model families and pretraining (16)](#topic-models) · [Alignment, distillation and reasoning (6)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (4)](#topic-evaluation) · [Applications (6)](#topic-applications)
+[Foundations and objectives (14)](#topic-foundations) · [Model families and pretraining (17)](#topic-models) · [Alignment, distillation and reasoning (6)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (4)](#topic-evaluation) · [Applications (6)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -14,6 +14,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 | :--- | :--- | :--- |
 | [Spherical Brownian Diffusion for Language Modeling](https://arxiv.org/abs/2610.35101) | arXiv 2026 | — |
 | [CoBit: Language Modeling with Bitstream Diffusion](https://arxiv.org/abs/2605.07013) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151917) | [Code](https://github.com/GBATZOLIS/BitstreamDiffusion) · [Weights](https://huggingface.co/gbatzolis/CoBit) |
+| [Unlocking Continuous Diffusion Language Models via Discrete Stochastic Localization](https://arxiv.org/abs/2602.16169) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/153666) | — |
 | [CANDI: Hybrid Discrete-Continuous Diffusion Models](https://arxiv.org/abs/2510.22510) | [ICML 2026](https://proceedings.mlr.press/v306/pynadath26a.html) | — |
 | [Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](https://arxiv.org/abs/2510.03206) | [ICML 2026](https://proceedings.mlr.press/v306/zhou26bd.html) | [Code](https://github.com/zhouc20/CCDD) |
 | [Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling](https://arxiv.org/abs/2510.01329) | [ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b77b5e422b4e070e2811b73ea9bcf7-Abstract-Conference.html) | [Code](https://github.com/apple-aiml-research/ml-cadd) · [Weights](https://huggingface.co/apple/CADD-Base-7B) |
@@ -31,6 +32,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 
 - **SBD** — Uses Brownian motion on a sphere to define a forward process and compares samplers for its reverse process.
 - **CoBit** — Represents tokens by fixed-width bits and denoises their continuous noisy values with contextual corrections.
+- **DSL** — Uses unit-sphere token embeddings and a continuous localization channel; a denoiser that reads the noisy state supports both continuous and hybrid schedules.
 - **CANDI** — A hybrid process separates discrete identity corruption from continuous degradation of category ranks.
 - **CCDD** — Couples discrete sequence updates to an evolving continuous latent state used across reasoning steps.
 - **CADD** — Pairs masked discrete tokens with noisy continuous hints that carry information between denoising steps.
@@ -57,6 +59,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 | [Denoising Hierarchical Representations: Joint Continuous Diffusion for Language Modeling](https://arxiv.org/abs/2610.08738) | arXiv 2026 | [Code](https://github.com/matol-16/HCDLM) · [Weights](https://huggingface.co/matol-16/hcdlm) |
 | [Large Language Continuous Diffusion Models](https://arxiv.org/abs/2610.02665) | arXiv 2026 | [Code](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B/blob/main/modeling_nemotron_labs_sigma.py) · [Weights](https://huggingface.co/nvidia/Nemotron-Labs-Sigma-3B) |
 | [AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling](https://arxiv.org/abs/2608.02602) | arXiv 2026 | [Code](https://github.com/fyv587/AURORA-LM) · [Weights](https://huggingface.co/fyv587/aurora-gpt2-owt) |
+| [DSL-LLaDA: Scaling Continuous Denoising to 8B Masked Diffusion LMs](https://arxiv.org/abs/2606.01024) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2101/) | [Code](https://github.com/fengsxy/DSL-LLaDA) · [Weights](https://huggingface.co/liddlefish/DSL-LLaDA-Beta1) |
 | [BitLM: Unlocking Multi-Token Language Generation with Bitwise Continuous Diffusion](https://arxiv.org/abs/2605.11577) | arXiv 2026 | — |
 | [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/154716) | [Code](https://github.com/ByteDance-Seed/Cola-DLM) · [Weights](https://huggingface.co/ByteDance-Seed/Cola-DLM) |
 | [CoDAR: Continuous Diffusion Language Models are More Powerful Than You Think](https://arxiv.org/abs/2603.02547) | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1007/) | — |
@@ -77,6 +80,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 - **H-CoBit** — Jointly denoises token identities and coarse clusters of pretrained embeddings at different semantic resolutions.
 - **Nemotron-Labs-Sigma** — Warm-starts blockwise Gaussian embedding diffusion from autoregressive weights and studies reasoning and code generation.
 - **AURORA-LM** — Separately learns a decodable text representation and the diffusion prior that generates those representations.
+- **DSL-LLaDA** — Adapts an 8B masked model with Gaussian noise over soft embedding mixtures. All positions evolve as continuous vectors before final token selection.
 - **BitLM** — Runs a bitwise diffusion head over several token codes per block while retaining causal attention across blocks.
 - **Cola DLM** — Compresses groups of tokens into latent vectors and recovers discrete text with a causal decoder.
 - **CoDAR** — Investigates token-rounding errors and uses a contextual autoregressive decoder to read out continuous diffusion states.

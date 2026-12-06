@@ -4,7 +4,7 @@
 
 Benchmarks, comparisons and technical reports spanning families or leaving the state unspecified.
 
-[Model families and pretraining (1)](#topic-models) · [Alignment, distillation and reasoning (1)](#topic-training) · [Evaluation and analysis (1)](#topic-evaluation)
+[Model families and pretraining (1)](#topic-models) · [Alignment, distillation and reasoning (1)](#topic-training) · [Evaluation and analysis (2)](#topic-evaluation)
 
 <a id="topic-models"></a>
 
@@ -42,11 +42,13 @@ Benchmarks, comparisons and technical reports spanning families or leaving the s
 
 | Paper | Venue | Resources |
 | :--- | :--- | :--- |
+| [Diffusion Large Language Models as Judges: Accuracy, Latency and Biases](https://arxiv.org/abs/2611.36705) | EACL 2027 (accepted) | [Code](https://github.com/epfl-mints/dllms-as-judges) |
 | [Generative Frontiers: Why Evaluation Matters for Diffusion Language Models](https://arxiv.org/abs/2604.02718) | arXiv 2026 | — |
 
 <details>
 <summary>Reading notes</summary>
 
+- **dLLMs as Judges** — Compares diffusion judges with capability-matched autoregressive judges on human agreement, latency and nine biases. The code is for evaluation and analysis.
 - **Generative Frontiers** — Relates sample entropy to generative perplexity and compares samplers across a range of settings.
 
 </details>
