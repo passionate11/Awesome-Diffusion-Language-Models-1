@@ -4,7 +4,7 @@
 
 A learned velocity transports continuous states toward text representations.
 
-[Foundations and objectives (3)](#topic-foundations) · [Model families and pretraining (7)](#topic-models) · [Alignment, distillation and reasoning (2)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (1)](#topic-evaluation) · [Applications (2)](#topic-applications)
+[Foundations and objectives (3)](#topic-foundations) · [Model families and pretraining (8)](#topic-models) · [Alignment, distillation and reasoning (2)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (1)](#topic-evaluation) · [Applications (2)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -31,6 +31,7 @@ A learned velocity transports continuous states toward text representations.
 
 | Paper | Venue | Resources |
 | :--- | :--- | :--- |
+| [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732) | arXiv 2026 | — |
 | [SwaFlow: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale](https://arxiv.org/abs/2611.38244) | arXiv 2026 | [Code](https://github.com/swallow-llm/swaflow-suite) · [Weights](https://huggingface.co/tokyotech-llm/SwaFlow-3B-EMA) |
 | [CoRe: Jointly Learning Contextual Representations for Understanding and Generation](https://arxiv.org/abs/2611.31397) | arXiv 2026 | — |
 | [Large Flow Language Models](https://arxiv.org/abs/2610.28559) | arXiv 2026 | [Code](https://github.com/lafa-gh/large-flow-lms) · [Weights](https://huggingface.co/lafa-hf/lafa-0.5B) |
@@ -42,6 +43,7 @@ A learned velocity transports continuous states toward text representations.
 <details>
 <summary>Reading notes</summary>
 
+- **Unified Continuous Diffusion** — Uses flow matching for both image latents and frozen T5 text embeddings in one denoiser. Compares alternative text objectives under controlled pretraining; text length is supplied before generation.
 - **SwaFlow** — Evolves text representations along continuous hyperspherical trajectories. Releases training states and matched autoregressive runs; the clean-prefix stage improves conditioning on observed text.
 - **CoRe** — Learns contextual image and text representations jointly from scratch and flows Gaussian noise to either representation; the image-to-text path generates continuous states before text readout.
 - **Lafa** — Scales a blockwise flow to 8B parameters with causal context across blocks and asynchronous flow within each block.

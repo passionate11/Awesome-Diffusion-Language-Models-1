@@ -4,7 +4,7 @@
 
 学习速度场，把连续状态沿路径推进到文本表征。
 
-[基础理论与目标函数 (3)](#topic-foundations) · [模型家族与预训练 (7)](#topic-models) · [对齐、蒸馏与推理训练 (2)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (1)](#topic-evaluation) · [应用 (2)](#topic-applications)
+[基础理论与目标函数 (3)](#topic-foundations) · [模型家族与预训练 (8)](#topic-models) · [对齐、蒸馏与推理训练 (2)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (1)](#topic-evaluation) · [应用 (2)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -31,6 +31,7 @@
 
 | 论文 | 发表渠道 | 资源 |
 | :--- | :--- | :--- |
+| [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732) | arXiv 2026 | — |
 | [SwaFlow: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale](https://arxiv.org/abs/2611.38244) | arXiv 2026 | [代码](https://github.com/swallow-llm/swaflow-suite) · [权重](https://huggingface.co/tokyotech-llm/SwaFlow-3B-EMA) |
 | [CoRe: Jointly Learning Contextual Representations for Understanding and Generation](https://arxiv.org/abs/2611.31397) | arXiv 2026 | — |
 | [Large Flow Language Models](https://arxiv.org/abs/2610.28559) | arXiv 2026 | [代码](https://github.com/lafa-gh/large-flow-lms) · [权重](https://huggingface.co/lafa-hf/lafa-0.5B) |
@@ -42,6 +43,7 @@
 <details>
 <summary>逐篇导读</summary>
 
+- **Unified Continuous Diffusion** — 同一个去噪器对图像潜变量和冻结的 T5 文本嵌入做流匹配。在受控预训练中比较不同文本目标；生成前需指定文本长度。
 - **SwaFlow** — 在连续超球面上演化文本表征。发布训练状态和同数据的自回归对照，使用干净前缀补训练可改善模型按已知文本生成的能力。
 - **CoRe** — 从头联合学习图像和文本的上下文表征，将高斯噪声输运到相应空间；图生文先演化连续文本状态，再读出词元。
 - **Lafa** — 将分块流模型扩展到 80 亿参数，块间读取因果上下文，块内异步生成。

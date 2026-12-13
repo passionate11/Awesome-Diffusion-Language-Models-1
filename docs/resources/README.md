@@ -8,6 +8,10 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 
 | Paper | Venue | Code | Weights |
 | :--- | :--- | :--- | :--- |
+| [Suppress-Release Decoding](https://arxiv.org/abs/2612.16437) | AAAI 2027 | [Code](https://github.com/Yumo199/Suppress-Release-Decoding) | — |
+| [Token Abstention Training](https://arxiv.org/abs/2612.16095) | arXiv 2026 | [Code](https://github.com/JDevasier/token-abstention-training) | [Weights](https://huggingface.co/anon-2027-tat/iLLaDA-8B-Instruct-TAT) |
+| [FoldBlock](https://arxiv.org/abs/2612.13531) | arXiv 2026 | [Code](https://github.com/Perseus037/FoldBlock) | — |
+| [Rider](https://arxiv.org/abs/2612.07680) | arXiv 2026 | [Code](https://github.com/RISE-X-Lab/Rider) | — |
 | [TIDEmark](https://arxiv.org/abs/2611.39168) | arXiv 2026 | [Code](https://github.com/omerlux/TIDEmark) | — |
 | [Total Correlation](https://arxiv.org/abs/2611.31990) | [NeurIPS 2026 DiffuLM Workshop](https://7amin.github.io/diffulm-neurips2026/papers.html) | [Code](https://github.com/DovudAsadov/dllm-total-correlation) | — |
 | [Clover-35B-A3B-Preview](https://arxiv.org/abs/2611.24636) | arXiv 2026 | [Code](https://github.com/DiffuSpace/Clover-35B-A3B-Preview) | [Weights](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) |
@@ -16,6 +20,7 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 | [OnTrack](https://arxiv.org/abs/2610.31576) | arXiv 2026 | [Code](https://github.com/jinya1013/ontrack) | [Weights](https://huggingface.co/jinyas/ontrack) |
 | [CoDR](https://arxiv.org/abs/2610.08833) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1230/) | [Code](https://github.com/YueWu0301/CoDR) | — |
 | [Flash-dLLM](https://arxiv.org/abs/2609.26796) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152191) | [Code](https://github.com/VILA-Lab/Flash-dLLM) | — |
+| [PACE-dLLM](https://arxiv.org/abs/2609.26249) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/149141) | [Code](https://github.com/shawnluxc/PACE-dLLM) | — |
 | [Zarya](https://arxiv.org/abs/2609.19868) | arXiv 2026 | [Code](https://github.com/ai-forever/zarya) | [Weights](https://huggingface.co/ai-forever/Zarya-1.7B) |
 | [CARVE](https://arxiv.org/abs/2608.30922) | [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2411/) | [Code](https://github.com/wailji/CARVE) | — |
 | [Entropy-Valley](https://arxiv.org/abs/2608.22274) | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.623/) | [Code](https://github.com/Entropy-Valley/Entropy-Valley) | [Weights](https://huggingface.co/YanZhanPKU/Entropy-Valley-LLaDA-8B-En2Zh) |
@@ -134,6 +139,7 @@ Each link belongs to the paper or an explicitly identified release. Sampler-only
 
 | Paper | Venue | Code | Weights |
 | :--- | :--- | :--- | :--- |
+| [SC-dLLM](https://arxiv.org/abs/2612.16310) | arXiv 2026 | [Code](https://github.com/xyangzhou/SC-dLLM) | [Weights](https://huggingface.co/xyangzhou/SC-dLLM) |
 | [Open CDLM](https://arxiv.org/abs/2611.27536) | arXiv 2026 | [Code](https://github.com/polyadic-research/open_cdlm) | — |
 | [LLaCO](https://arxiv.org/abs/2610.32604) | arXiv 2026 | [Code](https://github.com/WhenGIX/LLaCO) | [Weights](https://huggingface.co/escapist413/LLaCO-8B) |
 | [H-CoBit](https://arxiv.org/abs/2610.08738) | arXiv 2026 | [Code](https://github.com/matol-16/HCDLM) | [Weights](https://huggingface.co/matol-16/hcdlm) |
