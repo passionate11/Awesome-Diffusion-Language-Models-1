@@ -4,7 +4,7 @@
 
 在词嵌入、单纯形上的连续表示或编码器潜空间中对实数向量去噪。
 
-[基础理论与目标函数 (14)](#topic-foundations) · [模型家族与预训练 (17)](#topic-models) · [对齐、蒸馏与推理训练 (6)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (4)](#topic-evaluation) · [应用 (6)](#topic-applications)
+[基础理论与目标函数 (14)](#topic-foundations) · [模型家族与预训练 (18)](#topic-models) · [对齐、蒸馏与推理训练 (6)](#topic-training) · [采样与推理系统 (6)](#topic-inference) · [评测与分析 (5)](#topic-evaluation) · [应用 (6)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -53,6 +53,7 @@
 
 | 论文 | 发表渠道 | 资源 |
 | :--- | :--- | :--- |
+| [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) | arXiv 2026 | [代码](https://github.com/xyangzhou/SC-dLLM) · [权重](https://huggingface.co/xyangzhou/SC-dLLM) |
 | [LLaCO: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling](https://arxiv.org/abs/2610.32604) | arXiv 2026 | [代码](https://github.com/WhenGIX/LLaCO) · [权重](https://huggingface.co/escapist413/LLaCO-8B) |
 | [Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation](https://arxiv.org/abs/2610.31305) | arXiv 2026 | — |
 | [Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization](https://arxiv.org/abs/2610.09311) | arXiv 2026 | — |
@@ -74,6 +75,7 @@
 <details>
 <summary>逐篇导读</summary>
 
+- **SC-dLLM** — 把自回归检查点改造成分块生成：每块从掩码开始，未定位置跨步保留随机连续嵌入，高置信度预测则提交为离散词元。公开实现包含训练和推理。
 - **LLaCO** — 测量噪声使最近词元发生变化的时点，利用候选词元的竞争关系设计噪声日程。
 - **Cola2** — 学习可变长度语义片段，平衡连续压缩表示的生成与离散文本重建。
 - **BLD** — 每个文本块只保留一个去噪状态，再用局部自回归分支并行展开各块。
@@ -150,6 +152,7 @@
 
 | 论文 | 发表渠道 | 资源 |
 | :--- | :--- | :--- |
+| [Representing Text for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.08555) | arXiv 2026 | — |
 | [Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models](https://arxiv.org/abs/2611.27536) | arXiv 2026 | [代码](https://github.com/polyadic-research/open_cdlm) |
 | [Scaling and Distilling Text Embeddings for Better Diffusibility](https://arxiv.org/abs/2610.01016) | arXiv 2026 | [代码](https://github.com/la0ka1/diffusing-scaled-text-embeddings) · [权重](https://huggingface.co/la0ka1/T5Gemma-2-270M-OWTdistilled) |
 | [Continuous Diffusion Scales Competitively with Discrete Diffusion for Language](https://arxiv.org/abs/2605.18530) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152067) | — |
@@ -158,6 +161,7 @@
 <details>
 <summary>逐篇导读</summary>
 
+- **Representing Text for Continuous DLMs** — 梳理词元对齐特征、词表索引或比特表示、以及片段潜变量，区分可准确还原文本和适合生成去噪。
 - **Open CDLM** — 演示重复采样同一段文本也能得到看似理想的困惑度与词熵，再从语料集合层面比较生成文本和真实文本。
 - **Diffusibility** — 比较不同文本编码器形成的扩散空间，并检验小编码器能否通过蒸馏继承其几何结构。
 - **RePlaid** — 更新 Plaid 架构，在对齐模型设计与计算规模的条件下比较连续和离散扩散。

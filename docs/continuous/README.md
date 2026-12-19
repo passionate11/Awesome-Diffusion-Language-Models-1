@@ -4,7 +4,7 @@
 
 The noisy state is a real-valued vector, such as a token embedding, simplex logit or encoded latent.
 
-[Foundations and objectives (14)](#topic-foundations) · [Model families and pretraining (17)](#topic-models) · [Alignment, distillation and reasoning (6)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (4)](#topic-evaluation) · [Applications (6)](#topic-applications)
+[Foundations and objectives (14)](#topic-foundations) · [Model families and pretraining (18)](#topic-models) · [Alignment, distillation and reasoning (6)](#topic-training) · [Sampling and serving (6)](#topic-inference) · [Evaluation and analysis (5)](#topic-evaluation) · [Applications (6)](#topic-applications)
 
 <a id="topic-foundations"></a>
 
@@ -53,6 +53,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 
 | Paper | Venue | Resources |
 | :--- | :--- | :--- |
+| [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) | arXiv 2026 | [Code](https://github.com/xyangzhou/SC-dLLM) · [Weights](https://huggingface.co/xyangzhou/SC-dLLM) |
 | [LLaCO: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling](https://arxiv.org/abs/2610.32604) | arXiv 2026 | [Code](https://github.com/WhenGIX/LLaCO) · [Weights](https://huggingface.co/escapist413/LLaCO-8B) |
 | [Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation](https://arxiv.org/abs/2610.31305) | arXiv 2026 | — |
 | [Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization](https://arxiv.org/abs/2610.09311) | arXiv 2026 | — |
@@ -74,6 +75,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 <details>
 <summary>Reading notes</summary>
 
+- **SC-dLLM** — Converts autoregressive checkpoints to blockwise generation: each block starts masked, unresolved positions retain stochastic continuous embeddings, and confident predictions become discrete tokens. The release includes training and inference.
 - **LLaCO** — Measures when noisy embeddings switch their nearest token and uses those competitions to shape the noise schedule.
 - **Cola2** — Learns variable semantic spans and balances compressed continuous generation against discrete reconstruction.
 - **BLD** — Denoises one latent per text block, then realizes the blocks in parallel with local autoregressive branches.
@@ -150,6 +152,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 
 | Paper | Venue | Resources |
 | :--- | :--- | :--- |
+| [Representing Text for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.08555) | arXiv 2026 | — |
 | [Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models](https://arxiv.org/abs/2611.27536) | arXiv 2026 | [Code](https://github.com/polyadic-research/open_cdlm) |
 | [Scaling and Distilling Text Embeddings for Better Diffusibility](https://arxiv.org/abs/2610.01016) | arXiv 2026 | [Code](https://github.com/la0ka1/diffusing-scaled-text-embeddings) · [Weights](https://huggingface.co/la0ka1/T5Gemma-2-270M-OWTdistilled) |
 | [Continuous Diffusion Scales Competitively with Discrete Diffusion for Language](https://arxiv.org/abs/2605.18530) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/152067) | — |
@@ -158,6 +161,7 @@ The noisy state is a real-valued vector, such as a token embedding, simplex logi
 <details>
 <summary>Reading notes</summary>
 
+- **Representing Text for Continuous DLMs** — Surveys token-aligned features, vocabulary-indexed or bitwise states, and span latents; distinguishes faithful reconstruction from suitability for generative denoising.
 - **Open CDLM** — Shows how duplicate samples can look good under perplexity and unigram entropy, then compares generated and real text collections.
 - **Diffusibility** — Compares text encoders as diffusion spaces and tests whether a smaller encoder can inherit their useful geometry.
 - **RePlaid** — Modernizes Plaid and compares continuous and discrete diffusion under matched architectures and scaling budgets.
